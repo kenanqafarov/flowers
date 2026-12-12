@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/botanical-point-lines.html"
+    },
+    {
+      "source": "/botanical",
+      "destination": "/botanical-point-lines.html"
+    },
+    {
+      "source": "/tulip",
+      "destination": "/tulip.html"
+    },
+    {
+      "source": "/pinkblue",
+      "destination": "/pinkblue.html"
+    }
+  ]
+}
